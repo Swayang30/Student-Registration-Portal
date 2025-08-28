@@ -1,0 +1,17 @@
+Q1. What is the capital of France?
+a) Berlin
+b) London
+c) Paris
+d) Madrid
+
+Q2. Which language is used for Android development?
+a) Java
+b) Python
+c) Swift
+d) C#
+
+Q3. What does JVM stand for?
+a) Java Variable Machine
+b) Java Virtual Machine
+c) Java Verified Mode
+d) Just Virtual Machine
